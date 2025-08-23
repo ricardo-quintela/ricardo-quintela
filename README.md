@@ -1,6 +1,6 @@
 <p align='center'>
   <a href="https://www.linkedin.com/in/ricardo-quintela/">
-    <img src="https://img.shields.io/static/v1?logo=LinkedIn&label=LinkedIn&message=Ricardo Quintela&color=blue" />
+    <img src="https://img.shields.io/static/v1?label=LinkedIn&message=Ricardo Quintela&color=blue" />
   </a>&nbsp;&nbsp;
   <a href="https://ricardo-quintela-dev.itch.io/">
     <img src="https://img.shields.io/static/v1?logo=Itch.io&label=Itch.io&message=ricardo-quintela-dev&color=orange" />        
