@@ -17,7 +17,7 @@
 <h1 align='center'>My skills (in order of knowledge)</h1>
 
 ## Programming Languages
-[![My Skills](https://skillicons.dev/icons?i=python,java,rust)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=python,java,c,rust)](https://skillicons.dev)
 ## Web
 [![My Skills](https://skillicons.dev/icons?i=html,css,ts,react,sass,js,bootstrap)](https://skillicons.dev)  
 [![My Skills](https://skillicons.dev/icons?i=django,fastapi,flask,spring)](https://skillicons.dev)  
