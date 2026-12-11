@@ -19,9 +19,9 @@
 ## Programming Languages
 [![My Skills](https://skillicons.dev/icons?i=java,cs,python,c,rust)](https://skillicons.dev)
 ## Web
-[![My Skills](https://skillicons.dev/icons?i=ts,js,react,sass,css,html,bootstrap)](https://skillicons.dev)  
+[![My Skills](https://skillicons.dev/icons?i=ts,js,npm,webpack,react,sass,less,css,html,bootstrap)](https://skillicons.dev)  
 [![My Skills](https://skillicons.dev/icons?i=django,fastapi,flask,spring,dotnet)](https://skillicons.dev)  
 ## Others
 [![My Skills](https://skillicons.dev/icons?i=postgres,sqlite,docker,tauri,kafka,maven,mongodb,aws)](https://skillicons.dev)  
 ## Fun stuff
-[![My Skills](https://skillicons.dev/icons?i=regex,arduino,unity,figma,sklearn)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=neovim,regex,arduino,unity,figma,sklearn)](https://skillicons.dev)
