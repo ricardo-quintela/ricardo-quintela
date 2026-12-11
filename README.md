@@ -9,8 +9,8 @@
 
 <h1 align='center'>🖐 Hello, I'm Ricardo Quintela</h1>
 <ul>
-  <li>💻 Software Developer</li>
-  <li>📚 Master's degree in Informatics Engineering at Universidade de Coimbra, specialized in Software Engineering</li>
+  <li>💻 Software Developer - mostly Frontend</li>
+  <li>📚 Master's degree in Informatics Engineering at Universidade de Coimbra, major in Software Engineering</li>
   <li>📧 How to reach me: ricardo.dev185@gmail.com</li>
 </ul>
 
